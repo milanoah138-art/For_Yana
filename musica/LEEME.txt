@@ -1,0 +1,9 @@
+Pon aquí la canción (mp3), por ejemplo:  nuestra-cancion.mp3
+(sin espacios ni tildes en el nombre)
+
+Luego, en index.html, arriba del todo (CONFIG), cambia:
+  cancion: "",
+por:
+  cancion: "musica/nuestra-cancion.mp3",
+
+Si no pones canción, suena la melodía que hace el propio juego.
